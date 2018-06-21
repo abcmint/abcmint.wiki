@@ -29,7 +29,7 @@ the abc folder:
     Unix: ~/.abc
 
 * Step4: Type “importkey the_key_you_have_dumped” on the debug window. E.g.
-
 importkey 1QiikVY96vsmBpDrWV4……
 
-Note: Since the key is large, you may wait a minute to import your key.
+## Note: 
+Since the key is large, you may wait a minute to import your key.
