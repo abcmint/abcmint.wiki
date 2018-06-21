@@ -24,7 +24,7 @@ the abc folder:
 
     Windows >= Vista: C:\Users\Username\AppData\Roaming\abc
 
-    Mac: ~/Library/Application Support/abc
+    Mac: ~/Library/Application Support/abc (this is a hidden file, and you need to make it visible to see it)
 
     Unix: ~/.abc
 
