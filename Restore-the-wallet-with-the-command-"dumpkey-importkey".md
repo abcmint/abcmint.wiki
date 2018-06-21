@@ -8,7 +8,7 @@ Reveals the private key|public key|position corresponding to <abcmintaddress>, t
  
   
  
-## Steps to use "dumpkey" and "importkey" to restore the wallet:
+## Ø Steps to use "dumpkey" and "importkey" to restore the wallet:
  
 * step1: Type  “dumpkey  your_abcmint_address“ on the debug widow. E.g.
 
@@ -31,5 +31,5 @@ the abc folder:
 * Step4: Type “importkey the_key_you_have_dumped” on the debug window. E.g.
 importkey 1QiikVY96vsmBpDrWV4……
 
-## Note: 
+## Ø Note: 
 Since the key is large, you may wait a minute to import your key.
