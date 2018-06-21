@@ -1,10 +1,10 @@
  
 If the wallet is corrupted due to database corruption, please don't worry, your coins are safely recorded on the chain. You can use the command below to restore your wallet.
  
-## Ø  dumpkey <abcmintaddress>
+## Ø  dumpkey \<abcmintaddress\>
 usage:
  
-Reveals the private key|public key|position corresponding to <abcmintaddress>, this would cost a few minutes
+Reveals the private key|public key|position corresponding to \<abcmintaddress\>; this will take a few minutes.
  
   
  
